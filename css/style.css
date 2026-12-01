@@ -100,3 +100,6 @@ footer { border-top:1px solid var(--line); background:white; padding:26px 0; col
   .folder-hero .folder-icon { width:52px; height:52px; flex-basis:52px; }
   .footer-inner { flex-direction:column; align-items:flex-start; }
 }
+.notice {
+  display: none !important;
+}
