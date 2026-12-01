@@ -1,5 +1,6 @@
 
 document.addEventListener("DOMContentLoaded", () => {
+ document.querySelector(".notice")?.remove();
  const slug = document.body.dataset.slug;
  const folder = window.BIBLIOTECA.folders.find(f => f.slug === slug);
  if (!folder) return;
