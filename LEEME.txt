@@ -1,0 +1,16 @@
+BIBLIOTECA DIGITAL — INSTITUCIÓN EDUCATIVA LAS DELICIAS
+
+El sitio contiene una portada y 15 páginas individuales de secciones.
+Para abrirlo localmente, extrae el ZIP y abre index.html en el navegador.
+
+Los enlaces se administran en js/data.js.
+Cada carpeta tiene su propio teraboxUrl. No compartas contraseñas.
+
+IMPORTANTE:
+El enlace de la sección "Las Delicias..." es http://youtu.be/J4C6TW9YPI8,
+que corresponde a YouTube y no a una carpeta de TeraBox. La página lo muestra
+como "Ver video en YouTube". Si querías una carpeta, reemplázalo por el enlace
+público correcto en js/data.js.
+
+Los otros 14 enlaces son enlaces de TeraBox. Su acceso depende de que sigan
+activos y tengan permisos públicos de visualización.
