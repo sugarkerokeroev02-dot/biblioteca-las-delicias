@@ -7,7 +7,7 @@ window.BIBLIOTECA = {
   motto: "Identidad · Ecología · Liderazgo",
   rootTeraboxUrl: "https://1024terabox.com/s/1Zx-4ZLAtEjQQeY437CWnNg",
   folders: [
-    { name: "Las Delicias...", slug: "las-delicias", description: "Colección general de materiales y archivos de la institución.", icon: "folder", teraboxUrl: "http://youtu.be/J4C6TW9YPI8" },
+    { name: "Las Delicias...", slug: "las-delicias", description: "Colección general de materiales y archivos de la institución.", icon: "folder", teraboxUrl: "https://1024terabox.com/s/1nJQisUQOhi_RpW6fUa4Dqg" },
     { name: "Videos Taita Eloi Documental", slug: "videos-taita-eloi-documental", description: "Registro audiovisual y documental sobre Taita Eloi.", icon: "video", teraboxUrl: "https://1024terabox.com/s/1x9HIBt33oMCa5iS41eHhNA" },
     { name: "Kolla Raymi", slug: "kolla-raymi", description: "Memoria y registros de la celebración del Kolla Raymi.", icon: "sun", teraboxUrl: "https://1024terabox.com/s/1PCJ8_PAS9NA-2s3TneCNgA" },
     { name: "Videos visita petroglifos", slug: "videos-visita-petroglifos", description: "Videos de la visita pedagógica a los petroglifos.", icon: "video", teraboxUrl: "https://1024terabox.com/s/1bSzAuanM0mspzlls86gOuA" },
